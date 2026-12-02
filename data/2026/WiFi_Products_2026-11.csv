@@ -1,0 +1,146 @@
+cid,brand,product,model_number,date_certified,category,frequency_band,wifi_support_list,wifi_n,wifi_ac,wifi_6,wifi_7
+WFA127943,Zebra Technologies,MC9450,MC9450,2026-11-30,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142669,TCL Communication Ltd.,8469A,8469A,2026-11-30,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142676,"Grandstream Networks, Inc.",Wall-Mounted Tri-Band Wi-Fi 7 Access Point,GWN7672WM Pro,2026-11-30,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142698,Zebra Technologies,DS369X,DS369X,2026-11-30,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142672,TCL Communication Ltd.,T853M,T853M,2026-11-27,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142673,TCL Communication Ltd.,T852S,T852S,2026-11-27,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA136486,Acer Inc.,Tablet PC,A25005,2026-11-27,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142670,TCL Communication Ltd.,8469B,8469B,2026-11-27,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142671,TCL Communication Ltd.,T852M,T852M,2026-11-27,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142654,DENSO TEN Ltd.,Car Navigation,TN0051N,2026-11-26,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA140797,Texas Instruments,CC33XX RTOS MCU,CC335X,2026-11-26,Other,2.4 GHz; 5 GHz,n,True,False,False,False
+WFA142394,Verve Connect Ltd.,smart phone,IMO Q6 Pro,2026-11-26,Phones,2.4 GHz,n,True,False,False,False
+WFA142096,Dongfeng Motor Group Company Limited,M6-8295,V9,2026-11-26,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142580,CARLO GAVAZZI CONTROLS S.P.A.,EM630 Energy meter Wireless M-Bus,EM630 W XX53 X WX XX X,2026-11-26,Other,2.4 GHz,n,True,False,False,False
+WFA142581,CARLO GAVAZZI CONTROLS S.P.A.,EM640 Energy meter Wireless M-Bus,EM640 W AV23 X WX XX X,2026-11-26,Other,2.4 GHz,n,True,False,False,False
+WFA142642,"Shenzhen SDMC Technology Co., Ltd",Digital Projector,TK805i,2026-11-26,Computers & Accessories,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA130772,NXP Semiconductors,RW612,RW612,2026-11-26,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA138093,Texas Instruments,CC350xE,CC350xE,2026-11-26,Other,2.4 GHz,"n, 6",True,False,True,False
+WFA142636,Motorola Solutions,TLK 25e Wi-Fi,HK2205A,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142638,Motorola Solutions,TLK 25a Wi-Fi,HK2208A,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142640,Motorola Solutions,TLK 25 Wi-Fi,HK2198A,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA136478,Texas Instruments,CC355xE,CC355xE,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142639,Motorola Solutions,TLK 25j Wi-Fi,HK2209A,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142637,Motorola Solutions,TLK 25 Wi-Fi,HK2206A,2026-11-25,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142624,Ruijie Networks,Wireless Access Point,RG-AP1920(V2),2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA129476,Motorola Solutions,TLK 25,HK2197A,2026-11-24,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142609,"Shenzhen Skypine Digital Technology Co., Ltd",Multifunction Intelligent Cockpit Assembly,ME123,2026-11-24,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142625,Ruijie Networks,Wireless Access Point,RG-AP9520-RDX,2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142615,TP-Link Systems Inc.,BE7200 Dual-Band Wi-Fi 7 VDSL / 2.5G Ethernet Modem Router,TP-LinkBox 7 Pro,2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142614,TP-Link Systems Inc.,BE3600 Dual-Band Wi-Fi 7 VDSL / 2.5G Ethernet Modem Router,TP-LinkBox 7,2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141873,Neusoft Corporation,Head Unit,BAM2601MA,2026-11-24,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142620,Ruijie Networks,Wireless Access Point,RG-MAP920-SF-M(V3),2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142616,Ruijie Networks,Wireless Access Point,RG-AP7136-R,2026-11-24,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142621,Ruijie Networks,Wireless Access Point,RG-AP9220-R(V2),2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142622,Ruijie Networks,Wireless Access Point,RG-AP6930-D,2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142623,Ruijie Networks,Wireless Access Point,RG-AP6930,2026-11-24,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142612,"CASTLES TECHNOLOGY CO., LTD.",POS Terminal,S1E4 PRO,2026-11-23,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA141208,"Shenzhen Skypine Digital Technology Co., Ltd",Infotainment System,NXT-GM,2026-11-23,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA141872,"Shanghai Pudong Yanfeng Automotive Components Co., Ltd.",ZXD3 CDC Platform,ICB173101,2026-11-23,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142539,Mercury Corporation,MCAP-704E,MCAP-704E,2026-11-23,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142595,"Zhuhai Pantum Electronics Co., Ltd.",BM4200 Series Printer,PT21B2C-S1B-01,2026-11-20,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142596,"Zhuhai Pantum Electronics Co., Ltd.",BM4200 Series Printer,PT21B3C-S1B-01,2026-11-20,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142594,"Zhuhai Pantum Electronics Co., Ltd.",BP4200 Series Printer,PT21B1C-S1B-01,2026-11-20,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142024,Acer Inc.,Tablet PC,A26017,2026-11-19,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142146,Acer Inc.,Tablet PC,A26014,2026-11-19,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA141482,"Zhuhai Pantum Electronics Co., Ltd.",BM4300 Series Printer,PT21B3C-S1B-02,2026-11-19,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142079,"Synaptics, Inc.",SYN43711,43711,2026-11-19,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142591,TP-Link Systems Inc.,BE5000 Ceiling Mount Wi-Fi 7 Access Point,EAP720,2026-11-19,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141984,Resideo USA LLC.,VISTAHX,SNT-HX,2026-11-18,Smart Home,2.4 GHz,n,True,False,False,False
+WFA141724,"Nubia Technology Co., Ltd.",5G Mobile Phone,NX819J,2026-11-18,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142555,Hansong (Nanjing) Technology Ltd.,Arpeggio SI250,SI250,2026-11-18,"Gaming, Media & Music",2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142574,Zyxel Communications Corporation,5G NR Indoor Router,NR5313V2,2026-11-18,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142582,"Home Depot Product Authority, LLC",Hampton Bay 24ft Commercial Grade Smart Shatterproof Color Changing String Lights,H-0825-0003-S,2026-11-18,Smart Home,2.4 GHz,n,True,False,False,False
+WFA142549,"Huizhou Foryou General Electronics Co., Ltd.",MBBras Classics,MBBras Classics,2026-11-17,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA141549,PATEO CONNECT Technology (Shanghai) Corporation,IN-VEHICLE INFOTAINMENT,PATEO-6125-00,2026-11-17,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142531,"Tozed Kangwei Tech Co., Ltd",Wireless Router,ZLT W3B4A,2026-11-16,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141392,Hewlett Packard Enterprise,AP-721H,AP-721H,2026-11-16,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142521,Visteon Corporation,XB3xx,RB3K2_R1324_P1324,2026-11-16,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142020,Hewlett Packard Enterprise,AP715,AP715,2026-11-16,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142517,HP Inc.,HP Laser 108w Plus,E05U8A,2026-11-16,Computers & Accessories,2.4 GHz,n,True,False,False,False
+WFA142528,"Tozed Kangwei Tech Co., Ltd",Wireless Router,ZLT W3B4VA,2026-11-16,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142529,"Tozed Kangwei Tech Co., Ltd",Dual Band Wi-Fi 7 GPON Gateway,ZLT G3B4VA,2026-11-16,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142532,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar F601D-30-4G1V,2026-11-16,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142525,Extreme Networks,AP3060 Universal Wireless Wi-Fi 7 Outdoor Access Point,AP3060-WW,2026-11-16,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA140956,Mercury Corporation,MCAP-704I,MCAP-704I,2026-11-16,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141096,"Clover Network, LLC",Clover Mini,C306,2026-11-16,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA137863,Hewlett Packard Enterprise,AP-765,765,2026-11-16,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA140951,"JIANGXI HANSONG CAR ELECTRONICS CO.,LTD",12.6 Display Audio,DAF-1206,2026-11-13,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA134370,Husqvarna AB,Husqvarna 560 EPOS,560 EPOS,2026-11-12,Other,2.4 GHz,n,True,False,False,False
+WFA142514,COOSEA  GROUP  (HK)  COMPANY  LIMITED,Feature Phone,SN331D,2026-11-12,Phones,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142504,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar EG8145B7N-60,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142502,Extreme Networks,AP3020X Universal Wireless Wi-Fi 7 Indoor Access Point,AP3020X-WW,2026-11-12,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142498,TP-Link Systems Inc.,BE3600 Ceiling Mount Wi-Fi 7 Access Point,EAP723,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141710,Teldat S.A.U.,Wi-Fi 6 (802.11ax) indoor wireless access point,WAP880-IAX,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA134467,Husqvarna AB,Husqvarna Automower 420iQ,420iQ,2026-11-12,Other,2.4 GHz,n,True,False,False,False
+WFA141997,Teldat S.A.U.,Wi-Fi 6 (802.11ax) outdoor wireless access point,WAP680AX,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142506,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar K562e-30,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA134468,Husqvarna AB,Husqvarna Automower 440iQ,440iQ,2026-11-12,Other,2.4 GHz,n,True,False,False,False
+WFA142515,Zebra Technologies,ZD301-3 Desktop Printer,ZD301-3,2026-11-12,Computers & Accessories,2.4 GHz; 5 GHz,n,True,False,False,False
+WFA142505,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar EG8041X7-20,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142080,"Synaptics, Inc.",SYN4384,4384,2026-11-12,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142507,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar EG8041B7N-60,2026-11-12,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142512,Ingenico Terminals,Smart POS Terminal,AXIUM DX4 P,2026-11-12,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA125559,Husqvarna AB,Husqvarna 430X NERA,430X NERA,2026-11-12,Other,2.4 GHz,n,True,False,False,False
+WFA142261,Fortinet Inc.,FortiAP-435K,FortiAP-435K,2026-11-11,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142264,Ingenico Terminals,Smart POS Terminal,AXIUM DX4 PK,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142430,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFN0AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142421,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFA1AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142417,ASSA ABLOY AB,Yale Doorman L4 Pro,SL-111/P,2026-11-10,Smart Home,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142384,"Brady Worldwide, Inc.",Mobile Computer,CT37-X0N,2026-11-10,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142435,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFS1AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142434,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFS1AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142385,"Brady Worldwide, Inc.",Mobile Computer,CT37-X1N,2026-11-10,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142433,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFS0AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142431,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFN1AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142429,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFM1AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142428,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFM0AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142427,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFF0AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142426,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFE4AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142425,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFE3AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142423,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFE2AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142422,"Panasonic Automotive Systems Co., Ltd.",Car Audio System,CK-BLPFE0AJ,2026-11-10,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA139711,Hewlett Packard Enterprise,AP-723H,AP-723H,2026-11-10,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA135049,Hewlett Packard Enterprise,AP-725,AP-725,2026-11-10,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA139712,Hewlett Packard Enterprise,AP-725H,AP-725H,2026-11-10,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA137176,Hewlett Packard Enterprise,AP745,AP745,2026-11-10,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141735,MPGIO Co. Ltd,MPG-N200,MPG-N200,2026-11-09,"Tablets, Ereaders & Cameras",2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142267,HP Inc.,HP Laser MFP 115nw Plus,E05U0A,2026-11-09,Computers & Accessories,2.4 GHz,n,True,False,False,False
+WFA142388,ZTE Corporation,Home Gateway,ZXHN F7615UV3b0,2026-11-09,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142295,Extreme Networks,AP3020 Universal Wireless Wi-Fi 7 Indoor Access Point,AP3020-WW,2026-11-09,Routers,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142389,ZTE Corporation,Home Gateway,ZXHN F7715UV30,2026-11-09,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142387,ZTE Corporation,Home Gateway,ZXHN F6610UV90,2026-11-09,Routers,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA137794,Beken Corporation,BEKEN Wi-Fi & BLE Combo Module,BK7239N,2026-11-09,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142386,Desay SV Automotive,Domain Controller Module,JSG721C1,2026-11-09,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA131572,Intel,Intel® Wi-Fi 7 BE201,BE201,2026-11-09,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141041,Desay SV Automotive,Domain Controller Module,CSG901011,2026-11-09,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA132014,Silicon Laboratories Inc.,Singleband 802.11ax Advanced WiFi Combo Solution,SiWN917,2026-11-09,Other,2.4 GHz,"n, 6",True,False,True,False
+WFA142379,Sagemcom Broadband SAS,VSB3963 Gen,VSB3963,2026-11-06,Televisions & Set Top Boxes,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141619,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,A2780RR,2026-11-06,Smart Home,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA141617,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,RRE0VES,2026-11-06,Smart Home,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA129080,Silicon Laboratories Inc.,Singleband 802.11ax Advanced Wi-Fi Combo Solution,SiWG917,2026-11-06,Other,2.4 GHz,"n, 6",True,False,True,False
+WFA142309,"Spring sunshine technology Co., Limited",BLE Mesh Hub,LKGW20032,2026-11-05,Other,2.4 GHz,"n, 6",True,False,True,False
+WFA142041,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,A2950RR,2026-11-05,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA142356,"Brady Worldwide, Inc.",Mobile Computer,CT37X0N,2026-11-05,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA141891,Foxx Development Inc.,smart phone,A10,2026-11-05,Phones,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142355,"Brady Worldwide, Inc.",Mobile Computer,CT37X1N,2026-11-05,Phones,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA142042,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,RRE0VPC,2026-11-05,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA111502,"Espressif Systems (Shanghai) Co., Ltd.",Wi-Fi & Bluetooth Internet of Things Module,ESP32-C6-WROOM-1,2026-11-05,Other,2.4 GHz,"n, 6",True,False,True,False
+WFA142375,HMD Global Oy,Smart Phone,TA-1772,2026-11-05,Phones,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142378,Sagemcom Broadband SAS,VSB3716 Gen,VSB3716,2026-11-05,Televisions & Set Top Boxes,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142377,Sagemcom Broadband SAS,DIW3963 Gen,DIW3963,2026-11-05,Televisions & Set Top Boxes,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA141620,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,A3270RR,2026-11-04,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA140266,"Huizhou Foryou General Electronics Co., Ltd.",Palm Bay 900,i-10127b,2026-11-04,Other,2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA142287,NXP Semiconductors,RW610FML,RW610FML,2026-11-04,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142068,"Synaptics, Inc.",SYN43756E,43756E,2026-11-04,Other,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6",True,True,True,False
+WFA141621,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,A3270RR,2026-11-04,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA141623,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,RRE0BEC,2026-11-04,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA141622,"Beijing Roborock Technology Co., Ltd.",Robotic Vacuum Cleaner,RRE0BEC,2026-11-04,Smart Home,2.4 GHz,"n, 6",True,False,True,False
+WFA137542,"Shenzhen SDMC Technology Co., Ltd",BE7200 Dual Band WiFi GPON Terminal,NP7287G,2026-11-03,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA139953,Sagemcom Broadband SAS,DIW3716 Gen,DIW3716,2026-11-03,Televisions & Set Top Boxes,2.4 GHz; 5 GHz; 6 GHz,"n, ac, 6, 7",True,True,True,True
+WFA142314,Visteon Corporation,Mitsubishi Motors SDA6 IVI,SDA6,2026-11-03,Other,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA117639,"Dongguan Tristar Electronic Co., Ltd.",WIRELESS MULTIROOM LOUDSPEAKER,A10 MkII,2026-11-02,"Gaming, Media & Music",2.4 GHz; 5 GHz,"n, ac",True,True,False,False
+WFA135737,HP PPS India Operations Ltd,Wireless HP Jetdirect 3200w accessory with HP Color LaserJet Managed Flow MFP E877z,9R1U0A,2026-11-02,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
+WFA142333,"Huawei Technologies Co., Ltd.",Optical Network Terminal,OptiXstar HG8145B7N-60,2026-11-02,Routers,2.4 GHz; 5 GHz,"n, ac, 6, 7",True,True,True,True
+WFA135736,HP PPS India Operations Ltd,Wireless HP Jetdirect 3200w accessory with HP Color LaserJet Enterprise MFP M480,9R1U0A,2026-11-02,Computers & Accessories,2.4 GHz; 5 GHz,"n, ac, 6",True,True,True,False
